@@ -1,8 +1,8 @@
-# ROBOENGINE AI
+# TERVEXION
 
 **A free, browser-based LEGO SPIKE Prime course mapper and route planner.**
 
-ROBOENGINE AI lets users:
+TERVEXION lets users:
 - Enter robotics mat measurements in centimeters.
 - Mark a start, goal, obstacles, and mission locations on a grid.
 - Enter a manual LEGO parts inventory.
